@@ -1,0 +1,18 @@
+2026/03/12-12:07:20.656 1390 Reusing MANIFEST C:\Users\LENOVO\Downloads\whatbot\whatsapp_session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/12-12:07:20.660 1390 Recovering log #85
+2026/03/12-12:07:20.661 1390 Reusing old log C:\Users\LENOVO\Downloads\whatbot\whatsapp_session\Default\Local Storage\leveldb/000085.log 
+2026/03/12-12:09:21.421 5590 Level-0 table #89: started
+2026/03/12-12:09:21.439 5590 Level-0 table #89: 15223 bytes OK
+2026/03/12-12:09:21.444 5590 Delete type=0 #85
+2026/03/12-12:09:21.446 5590 Compacting 4@0 + 1@1 files
+2026/03/12-12:09:21.464 5590 Generated table #90@0: 98 keys, 9265 bytes
+2026/03/12-12:09:21.465 5590 Compacted 4@0 + 1@1 files => 9265 bytes
+2026/03/12-12:09:21.467 5590 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/03/12-12:09:21.471 5590 Delete type=2 #79
+2026/03/12-12:09:21.471 5590 Delete type=2 #81
+2026/03/12-12:09:21.472 5590 Delete type=2 #83
+2026/03/12-12:09:21.472 5590 Delete type=2 #86
+2026/03/12-12:09:21.472 5590 Delete type=2 #89
+2026/03/12-12:14:21.419 5590 Level-0 table #92: started
+2026/03/12-12:14:21.438 5590 Level-0 table #92: 17172 bytes OK
+2026/03/12-12:14:21.443 5590 Delete type=0 #88
